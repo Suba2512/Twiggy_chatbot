@@ -1,0 +1,9 @@
+node_modules/
+dist/
+web/dist/
+.env
+data/twiggy.db
+1797832421911-twiggy_genie_v1/
+1797832421911-twiggy_genie_v1.zip
+eval-results.json
+*.log
