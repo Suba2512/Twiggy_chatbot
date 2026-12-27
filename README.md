@@ -7,9 +7,9 @@ It combines:
 2. **Remote MCP Server (`/mcp`)** — Stateless Streamable HTTP server built with the official `@modelcontextprotocol/sdk`, Zod schemas, per-user Bearer token isolation, and **code-level safety guardrails**.
 3. **Genie Web App (`/`)** — Streaming chat UI with a collapsible **MCP tool-call trace**, live cart panel, editable safety profile, and live SSE order tracking.
 
-> **Live Deployment:** *(add your Render URL here after deploying)*  
-> **MCP Endpoint:** `<YOUR_URL>/mcp`  
-> **Eval Token Endpoint:** `POST <YOUR_URL>/api/eval/token`
+> **Live Deployment:** [https://twiggy-genie-m65l.onrender.com](https://twiggy-genie-m65l.onrender.com)  
+> **MCP Endpoint:** `https://twiggy-genie-m65l.onrender.com/mcp`  
+> **Eval Token Endpoint:** `POST https://twiggy-genie-m65l.onrender.com/api/eval/token`
 
 ---
 
